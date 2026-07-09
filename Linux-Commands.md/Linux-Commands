@@ -1,0 +1,52 @@
+# Linux Commands
+
+## pwd
+Shows the current working directory.
+
+## ls
+Lists files and folders.
+
+## ls -l
+Lists files with detailed information.
+
+## ls -la
+Lists all files, including hidden files.
+
+## cd
+Changes the current directory.
+
+## mkdir
+Creates a new directory.
+
+## touch
+Creates a new empty file.
+
+## cp
+Copies a file.
+
+## mv
+Moves or renames a file.
+
+## rm
+Deletes a file.
+
+## nano
+Opens a file in the Nano text editor.
+
+## cat
+Displays the contents of a file.
+
+## whoami
+Shows the current logged-in user.
+
+## hostname
+Displays the computer's hostname.
+
+## uname -a
+Shows information about the Linux kernel.
+
+## ip addr
+Displays network interface information and IP addresses.
+
+## nmap localhost
+Scans the local computer for open ports and services.

@@ -1,0 +1,12 @@
+# Project 1 Report
+
+## What I learned
+- Basic Linux terminal commands
+- Creating and navigating folders
+- Creating and copying files
+- Installing software using apt
+- Using Nmap to scan localhost
+- Organising my cybersecurity project in VS Code
+
+## Reflection
+This was my first time using Linux properly. At first I found the terminal confusing, but after practising commands like cd, ls and mkdir I became more confident. I also learned how to install Nmap and scan my own computer. Overall, this project helped me understand the basics of Linux and cybersecurity tools.

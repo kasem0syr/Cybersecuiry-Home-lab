@@ -1,0 +1,39 @@
+# Troubleshooting
+
+## Problem 1
+Ubuntu kept booting back into the installer after installation.
+
+### Cause
+The Ubuntu ISO was still attached to the virtual machine.
+
+### Solution
+Removed the ISO from the virtual machine settings and restarted the VM.
+
+---
+
+## Problem 2
+I typed `1s` instead of `ls`.
+
+### Solution
+Corrected the command to `ls`.
+
+---
+
+## Problem 3
+I created `notes.text` instead of `notes.txt`.
+
+### Solution
+Renamed the file using:
+
+mv notes.text notes.txt
+
+---
+
+## Problem 4
+The `cp` command could not find `notes.txt`.
+
+### Cause
+The filename was incorrect.
+
+### Solution
+Corrected the filename and copied the file successfully.
